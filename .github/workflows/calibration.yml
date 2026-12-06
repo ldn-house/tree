@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
 
       - name: Firmware carries the calibration codec unchanged
         run: cmp calib/seqfile.py firmware/app/seqfile.py
